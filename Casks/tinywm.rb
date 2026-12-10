@@ -1,6 +1,6 @@
 cask "tinywm" do
-  version "0.8.3"
-  sha256 "fe236214479d427b3275e1f46ab7556ee9cb51ddc030f93d91e6541b1f087f36"
+  version "0.9.0"
+  sha256 "d7d5d5b198743ec91c2ee75142ef54fbfa70e61b40d096b9ca2771ac35ea901f"
 
   url "https://github.com/daothanhduy305/tinywm/releases/download/v#{version}/tinywm-#{version}.zip"
   name "tinywm"
